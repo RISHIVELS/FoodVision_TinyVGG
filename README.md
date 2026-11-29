@@ -1,5 +1,7 @@
 # Food Vision
 
+![A collage of different foods](image/food101-2.0.0.png)
+
 Food Vision is a PyTorch image-classification project that trains a convolutional neural network to recognize three food classes: pizza, steak, and sushi. It uses the Pizza, Steak, Sushi dataset and saves trained weights and training plots in the repository.
 
 ## Training results
